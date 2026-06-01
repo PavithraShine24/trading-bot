@@ -1,17 +1,27 @@
-Binance Futures Testnet Trading Bot
-Overview
+# 🚀 Binance Futures Testnet Trading Bot
 
-This project is a Python-based trading bot that places BUY and SELL orders on Binance Futures Testnet (USDT-M).
+## 📌 Overview
 
-Features
-Market Orders
-Limit Orders
-BUY and SELL support
-Command Line Interface (CLI)
-Input Validation
-Logging
-Error Handling
-Project Structure
+This project is a Python-based trading bot that interacts with the **Binance Futures Testnet (USDT-M)** to place **BUY and SELL orders**.  
+
+It supports both **Market and Limit orders**, with proper validation, logging, and a command-line interface (CLI).
+
+---
+
+## ⚙️ Features
+
+- 📈 Market Orders
+- 📉 Limit Orders
+- 🔁 BUY and SELL support
+- 💻 Command Line Interface (CLI)
+- ✅ Input validation for safe execution
+- 🧾 Structured logging system
+- ❌ Error handling for API and input failures
+
+---
+
+## 📁 Project Structure
+
 trading_bot/
 │
 ├── bot/
@@ -29,34 +39,49 @@ trading_bot/
 ├── README.md
 ├── .gitignore
 └── .env
-Installation
 
-Install the required dependencies:
+---
 
+## 📦 Installation
+
+### 1️⃣ Clone the repository
+
+git clone https://github.com/PavithraShine24/trading-bot.git
+cd trading-bot
+
+### 2️⃣ Install dependencies
 pip install -r requirements.txt
-API Configuration
+
+🔐 API Configuration
 
 Create a .env file in the project root directory:
 
 API_KEY=your_api_key
 API_SECRET=your_api_secret
-Usage
-Market Buy Order
-python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
-Market Sell Order
-python cli.py --symbol BTCUSDT --side SELL --type MARKET --quantity 0.001
-Limit Buy Order
-python cli.py --symbol BTCUSDT --side BUY --type LIMIT --quantity 0.001 --price 50000
-Logging
 
-All API requests, responses, and errors are logged to:
+🚀 Usage
+📊 Market Order (BUY)
+python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
+📊 Market Order (SELL)
+python cli.py --symbol BTCUSDT --side SELL --type MARKET --quantity 0.001
+📉 Limit Order (BUY)
+python cli.py --symbol BTCUSDT --side BUY --type LIMIT --quantity 0.001 --price 50000
+📉 Limit Order (SELL)
+python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 50000
+🧾 Logging
+
+All API requests, responses, and errors are stored in:
 
 logs/trading.log
-Assumptions
-Binance Demo/Testnet account is configured.
-Valid API credentials are provided through the .env file.
-Internet connectivity is available.
-The application is executed using Python 3.x.
 
-Author
+This helps in debugging and tracking order execution history.
+
+⚠️ Assumptions
+Binance Futures Testnet account is used
+Valid API credentials are provided via .env
+Only USDT-M Futures supported
+Internet connection is required
+Python 3.x environment
+
+👨‍💻 Author
 Pavithra Shine
